@@ -23,7 +23,15 @@ permalink: /speakers/
       <td><strong><a href="https://horwitz.ai/">Eliahu Horwitz</a></strong></td>
       <td><strong><a href="https://soudry.github.io/">Daniel Soudry</a></strong></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://baulab.info/">David Bau</a></strong></td>
+      <td><strong>Stella Biderman</strong></td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
-More speakers to be announced soon.
+<aside class="site-announcement" aria-label="Virtual panel">
+  <strong>Virtual Panel</strong>
+  To be announced.
+</aside>
