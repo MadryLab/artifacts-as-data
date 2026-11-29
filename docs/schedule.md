@@ -6,14 +6,6 @@ layout: default
 
 The workshop will be held on December 13th, 2026, at the Palais des Congrès, room 241, and remotely. All times are local.
 
-- **Room:** 241 · **Capacity:** 220
-- **AV:** 1 lectern with microphone and 3 wireless microphones
-- **Workshop hours:** 8:30 AM–12:30 PM and 2:00–6:30 PM
-- **Lunch at the venue:** 12:30–2:00 PM. David Bau’s keynote ends at 12:35 PM, when the scheduled lunch break begins.
-- **Poster sessions:** 10:00–11:30 AM and 4:00–5:30 PM
-- **Keynotes:** 30-minute talks followed by 5 minutes of Q&A
-- **Spotlights:** 3-minute presentations followed by 2 minutes of Q&A each
-
 | Time | Session | Details |
 | ---- | ------- | ------- |
 | 8:30–8:50 AM | Gathering & Opening Remarks | Welcome, overview, and logistics |
