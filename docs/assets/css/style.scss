@@ -84,3 +84,7 @@ td {
 abstract {
   font-size: 0.90rem;
 }
+
+.schedule-table td:first-child {
+  white-space: nowrap;
+}
