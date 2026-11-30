@@ -85,6 +85,74 @@ abstract {
   font-size: 0.90rem;
 }
 
-.schedule-table td:first-child {
-  white-space: nowrap;
+.main-content .schedule-table {
+  display: table;
+  table-layout: fixed;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+  }
+
+  th:first-child {
+    width: 11rem;
+  }
+
+  th,
+  td {
+    padding: 1rem;
+    border: 0;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .schedule-time {
+    font-size: 0.95rem;
+  }
+
+  .session-details {
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    color: #555;
+  }
+
+  .spotlight-papers {
+    margin: 1rem 0 0;
+    padding: 0 0 0 1rem;
+    border-left: 2px solid #ddd;
+    list-style: none;
+    font-size: 1rem;
+    line-height: 1.5;
+
+    li + li {
+      margin-top: 1rem;
+    }
+  }
+
+  .paper-time,
+  .paper-title,
+  .paper-authors {
+    display: block;
+  }
+
+  .paper-time,
+  .paper-authors {
+    font-size: 0.875rem;
+    color: #555;
+  }
+
+  @media screen and (max-width: 42em) {
+    th:first-child {
+      width: 7rem;
+    }
+
+    th,
+    td {
+      padding: 0.75rem 0.5rem;
+      overflow-wrap: anywhere;
+    }
+
+    .spotlight-papers {
+      padding-left: 0.75rem;
+    }
+  }
 }
