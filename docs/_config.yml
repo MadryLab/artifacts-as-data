@@ -8,6 +8,7 @@ navigation:
   Home: "/"
   Call for Papers: "/cfp"
   Schedule: "/schedule"
+  Accepted Papers: "/papers"
   Speakers: "/speakers"
   Organizers: "/organizers"
   # Programme Committee: "/committee"
